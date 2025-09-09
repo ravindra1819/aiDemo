@@ -1,0 +1,29 @@
+/* styles.css */
+
+/* Reset or base styles (optional) */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* Custom link styling */
+a {
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+/* Custom hover effect for nav links */
+nav a:hover {
+  color: #2563eb; /* Tailwind's blue-600 */
+}
+
+/* Custom primary button (optional override) */
+.bg-primary-700 {
+  background-color: #1d4ed8; /* blue-700 */
+}
+
+.bg-primary-800 {
+  background-color: #1e40af; /* blue-800 */
+}
+
+/* You can override Tailwind classes like this if needed */
